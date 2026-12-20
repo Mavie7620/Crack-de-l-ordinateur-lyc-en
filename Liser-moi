@@ -1,0 +1,7 @@
+Comment l'executer?
+commence par déziper Emudhroll.zip
+Installe le dernier python sur le site officiel (python.org)
+vérifie qu'il s'est bien installé en allant dans la barre de recherche windows et tapper "cmd" et tappe dans la fênettre qui s'ouvre "python --version" si sa ne marche pas metté "python3 --version" ou "py --version" si la version indiquer est 3.9 ou + c'est bon passer a l'étape suivante sinon réinstallé la bonne version.
+ouvre le fichier Emudhroll vas dans la barre des liens appuie dessus et tappe "cmd" ensuite tu tape python main.py 
+une fois fait tu vas sur le chrombook et tu fait la manip. ⚠️ a bien mettre le port 8080 et non le port 80 ⚠️
+Besoin d'aide pour la manip? contacte moi sur discord. mon pseudo "MAVIE7620"
